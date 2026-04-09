@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Demo Project Starter (Agents System)
 
-## Getting Started
+A reusable starter template for building portfolio-ready demo projects with modular frontend architecture and agent-guided implementation.
 
-First, run the development server:
+## Purpose
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+This repository exists to standardize how demo projects are created, structured, and documented.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+It is designed to help new projects start with:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- thin route files
+- modular page composition
+- reusable UI primitives
+- clear separation of concerns
+- consistent documentation
+- predictable structure for coding agents like Codex
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Included Agents
 
-## Learn More
+The `.agents/` folder defines the project rules:
 
-To learn more about Next.js, take a look at the following resources:
+- `architecture-agent.md` → project structure and separation of concerns
+- `design-agent.md` → visual consistency and UI direction
+- `frontend-agent.md` → implementation standards
+- `qa-agent.md` → validation and review checklist
+- `docs-agent.md` → README and documentation quality
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Intended Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+All demo projects built from this starter should use this structure inside `src/`:
 
-## Deploy on Vercel
+- `app/` → route entrypoints only
+- `modules/` → page-level composition
+- `modules/*/sections/` → major page sections
+- `components/ui/` → reusable UI primitives
+- `components/[domain]/` → domain-specific components
+- `hooks/` → reusable stateful logic
+- `lib/` → types, data, and utilities
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## How to Use
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Clone this repository
+2. Update `.agents/PROJECT_CONTEXT.md`
+3. Create the project-specific modules, sections, components, hooks, and lib files
+4. Ask your coding agent to follow all rules inside `.agents/`
+5. Build the project on top of this architecture
+
+## Notes
+
+This is not meant to be a finished product.
+It is a reusable system for creating small, high-quality demo repositories faster and with better consistency.
